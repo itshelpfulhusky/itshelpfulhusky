@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hello
 
-<!--
-**itshelpfulhusky/itshelpfulhusky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate cybersecurity hobbyist with a keen interest in Capture The Flag (CTF) challenges. Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 🛡️ About Me
+- 💻 Cybersecurity enthusiast.
+- 🐾 A husky (I promise!)
+- 🔍 My profession isn't in IT, but I love to explore and learn in this field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Achievements
+- 🥇 **CTF Platforms**:
+  - TryHackMe: 444 completed rooms
+  - HackTheBox: 27 machine progress
+- 📜 **Certifications**:
+  - eJPTv1 (2021), eJPTv2 (2023)
+  - eCPPTv3 (2024)
+  - HTB CJCA (2026)
+  - HTB CPTS (2026)
+
+## 🎯 Goals
+ - Continue to progress my knowledge, emphasising hands-on keyboard experience.
+ - Make write-ups, useful repos and other content relating to CTFs / learning.
